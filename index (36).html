@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hameed Ullah | Digital Creator</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+text-align:center;
+}
+
+/* NAVBAR */
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:rgba(0,0,0,0.8);
+position:fixed;
+width:100%;
+z-index:1000;
+}
+
+nav h2{
+color:#00ffcc;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00ffcc;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(to right,#000,#001f1f);
+}
+
+.hero h1{
+font-size:55px;
+color:#00ffcc;
+}
+
+.hero p{
+margin-top:10px;
+font-size:20px;
+opacity:0.8;
+}
+
+button{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+background:#00ffcc;
+color:black;
+font-weight:bold;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:white;
+}
+
+/* SECTIONS */
+section{
+padding:100px 20px;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:#111;
+padding:25px;
+width:250px;
+border-radius:15px;
+transition:0.3s;
+box-shadow:0 0 15px rgba(0,255,204,0.2);
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #00ffcc;
+}
+
+/* FOOTER */
+footer{
+background:black;
+padding:20px;
+font-size:14px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+nav ul{
+display:none;
+}
+.hero h1{
+font-size:35px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>Hameed</h2>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home" class="hero">
+<h1 id="typing"></h1>
+<p>Digital Creator | Motivational & Islamic Content</p>
+<button onclick="showMessage()">Click Me</button>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I create powerful and inspiring content for social media platforms.
+My mission is to motivate and guide people through impactful videos.</p>
+</section>
+
+<section id="services">
+<h2>My Services</h2>
+<div class="cards">
+<div class="card">
+<h3>Video Editing</h3>
+<p>Professional short-form content creation.</p>
+</div>
+<div class="card">
+<h3>Motivational Content</h3>
+<p>Mindset transformation videos.</p>
+</div>
+<div class="card">
+<h3>Islamic Reminders</h3>
+<p>Quran & inspirational Islamic content.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: your@email.com</p>
+<p>TikTok: @yourusername</p>
+</section>
+
+<footer>
+© 2026 Hameed Ullah | All Rights Reserved
+</footer>
+
+<script>
+// Typing Effect
+const text = "Hameed Ullah";
+let i = 0;
+
+function typingEffect() {
+if (i < text.length) {
+document.getElementById("typing").innerHTML += text.charAt(i);
+i++;
+setTimeout(typingEffect, 100);
+}
+}
+
+typingEffect();
+
+// Button Click Alert
+function showMessage() {
+alert("Welcome to My Website 🔥");
+}
+</script>
+
+</body>
+</html>
